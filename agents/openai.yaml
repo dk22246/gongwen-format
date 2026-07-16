@@ -1,0 +1,7 @@
+interface:
+  display_name: "公文格式"
+  short_description: "按报送公文模板快速检查、整理已有 DOCX，并可生成规范公文初稿"
+  default_prompt: "Use $gongwen-format. For an existing DOCX format-only edit, preserve original text/highlights/comments and run the fast existing-DOCX formatter first; apply 有则检查、无则不强加."
+
+policy:
+  allow_implicit_invocation: true
